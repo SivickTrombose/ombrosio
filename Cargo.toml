@@ -1,0 +1,23 @@
+[workspace]
+default-members  =  ["ombrosio"]
+members          =  ["ombrosio"]
+
+[workspace.dependencies]
+cpal             =  "0.18.2"
+image            =  "0.25.10"
+softbuffer       =  "0.4.8"
+tiny-skia        =  "0.12.0"
+winit            =  "0.30.13"
+wgpu             =  "30.0.2"
+
+[workspace.package]
+authors          =  ["SivickTrombose <rodrosgalinha@gmail.com>"]
+categories       =  ["gui", "games", "graphics", "game-development", "web-programming"]
+description      =  "Ombrósio é um framework para criar jogos, aplicações desktop e web."
+edition          =  "2024"
+keywords         =  ["gui", "games", "applications", "rendering", "web"]
+readme           =  "docs/README.md"
+license          =  "AGPL-3.0-or-later"
+repository       =  "https://github.com/SivickTrombose/ombrosio.git"
+rust-version     =  "1.100.1"
+version          =  "0.1.0"

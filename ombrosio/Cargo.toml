@@ -1,0 +1,14 @@
+[dependencies]
+
+[package]
+name             =  "ombrosio"
+authors          =  { workspace = true }
+categories       =  { workspace = true }
+description      =  "ombrosio é uma crate umbrella que reexporta todos os módulos."
+edition          =  { workspace = true }
+keywords         =  { workspace = true }
+readme           =  { workspace = true }
+license          =  { workspace = true }
+repository       =  { workspace = true }
+rust-version     =  { workspace = true }
+version          =  { workspace = true }
