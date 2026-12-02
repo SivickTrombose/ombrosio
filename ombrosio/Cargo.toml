@@ -4,7 +4,7 @@
 name             =  "ombrosio"
 authors          =  { workspace = true }
 categories       =  { workspace = true }
-description      =  "ombrosio é uma crate umbrella que reexporta todos os módulos."
+description      =  { workspace = true }
 edition          =  { workspace = true }
 keywords         =  { workspace = true }
 readme           =  { workspace = true }
